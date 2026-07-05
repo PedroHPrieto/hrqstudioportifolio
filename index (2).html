@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pedro Henrique Prieto — HRQ Studio</title>
+<meta name="description" content="Digital Marketing & Creative Strategist. Fundador da HRQ Studio. Performance, conteúdo e audiovisual com estratégia real.">
+
+<!-- SEO -->
+<meta name="author" content="Pedro Henrique Prieto">
+<meta name="keywords" content="marketing digital, meta ads, performance marketing, social media, content strategy, branding, HRQ Studio, Pedro Henrique Prieto, Itu, São Paulo">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://pedrohprieto.github.io/hrqstudio">
+
+<!-- Open Graph (WhatsApp, LinkedIn, Facebook) -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pedrohprieto.github.io/hrqstudio">
+<meta property="og:title" content="Pedro Henrique Prieto — Digital Marketing & Creative Strategist">
+<meta property="og:description" content="Fundador da HRQ Studio. Especialista em performance marketing, conteúdo estratégico e produção audiovisual. Atmosfera Visual. Estratégia Real.">
+<meta property="og:locale" content="pt_BR">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Pedro Henrique Prieto — HRQ Studio">
+<meta name="twitter:description" content="Digital Marketing & Creative Strategist. Performance, conteúdo e audiovisual com estratégia real.">
+
+<!-- PWA / Mobile -->
+<meta name="theme-color" content="#0A0A0A">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="HRQ Studio">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --gold:#C9A84C;--gold-light:#E8D5A3;--gold-dark:#8B6914;
+  --ink:#0A0A0A;--off-white:#F5F4F0;--gray-line:rgba(201,168,76,0.2);
+  --muted:rgba(245,244,240,0.55);--muted2:rgba(245,244,240,0.35);
+}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--off-white);font-family:'Inter',sans-serif;font-weight:300;line-height:1.6}
+
+/* NAV */
+nav{position:fixed;top:0;width:100%;z-index:999;background:rgba(10,10,10,0.96);backdrop-filter:blur(12px);border-bottom:0.5px solid var(--gray-line);padding:1.25rem 4rem;display:flex;justify-content:space-between;align-items:center}
+.logo{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:300;letter-spacing:0.2em;color:var(--gold);text-transform:uppercase;text-decoration:none}
+.nav-links{display:flex;gap:2.5rem;list-style:none}
+.nav-links a{font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:rgba(245,244,240,0.45);text-decoration:none;transition:color .2s}
+.nav-links a:hover{color:var(--gold)}
+.nav-toggle{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px}
+.nav-toggle span{display:block;width:22px;height:1px;background:var(--off-white)}
+
+/* SECTIONS */
+section{padding:8rem 4rem 6rem;min-height:100vh}
+.eyebrow{font-size:9px;letter-spacing:0.3em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem;display:block}
+h1,h2{font-family:'Cormorant Garamond',serif;font-weight:300;line-height:1.08}
+h1{font-size:clamp(52px,7vw,96px);color:#fff;margin-bottom:.75rem}
+h2{font-size:clamp(36px,4.5vw,64px);color:#fff;margin-bottom:3rem}
+.gold-rule{width:48px;height:1px;background:var(--gold);margin:2.5rem 0}
+
+/* HERO */
+#home{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;padding-top:10rem}
+.hero-subtitle{font-family:'Cormorant Garamond',serif;font-size:24px;font-style:italic;color:var(--gold);margin-bottom:2rem;font-weight:300}
+.hero-desc{font-size:14px;line-height:1.9;color:var(--muted);max-width:420px;margin-bottom:2.5rem}
+.btn-row{display:flex;gap:1rem;flex-wrap:wrap}
+.btn-g{background:var(--gold);color:var(--ink);border:none;padding:.75rem 2.25rem;font-size:10px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;font-family:'Inter',sans-serif;font-weight:500;text-decoration:none;display:inline-block;transition:background .2s}
+.btn-g:hover{background:var(--gold-light)}
+.btn-o{background:transparent;color:var(--off-white);border:0.5px solid rgba(245,244,240,0.3);padding:.75rem 2.25rem;font-size:10px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;font-family:'Inter',sans-serif;text-decoration:none;display:inline-block;transition:border-color .2s,color .2s}
+.btn-o:hover{border-color:var(--gold);color:var(--gold)}
+.studio-card{border:0.5px solid var(--gray-line);padding:2.5rem;background:rgba(201,168,76,0.03)}
+.studio-tagline{font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:300;font-style:italic;color:#fff;line-height:1.35;margin-bottom:1.5rem}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:1.25rem}
+.pill{font-size:9px;letter-spacing:.12em;text-transform:uppercase;border:0.5px solid var(--gray-line);color:var(--muted);padding:5px 12px}
+.pill.g{border-color:var(--gold);color:var(--gold)}
+.contact-strip{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.5rem}
+.ci label{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:4px}
+.ci span{font-size:12px;color:rgba(245,244,240,0.65)}
+
+/* SOBRE */
+.about-grid{display:grid;grid-template-columns:1fr 340px;gap:5rem;align-items:start}
+.about-text p{font-size:14px;line-height:1.9;color:var(--muted);margin-bottom:1.25rem}
+.about-text strong{color:var(--off-white);font-weight:400}
+.sidebar{display:flex;flex-direction:column;gap:1.5rem}
+.sb-block{border:0.5px solid var(--gray-line);padding:1.5rem}
+.sb-label{font-size:9px;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem;display:block}
+.sb-row{display:flex;justify-content:space-between;padding:8px 0;border-top:0.5px solid var(--gray-line);font-size:12px}
+.sb-row:first-of-type{border-top:none}
+.sb-k{color:var(--muted2)}.sb-v{color:rgba(245,244,240,.8)}
+/* editable fields removed */
+
+/* MANIFESTO */
+.manifesto-grid{display:grid;grid-template-columns:1fr 1fr;gap:3px;margin:2.5rem 0}
+.m-item{border:0.5px solid var(--gray-line);padding:2.5rem;transition:background .2s}
+.m-item:hover{background:rgba(201,168,76,.04)}
+.m-not{font-size:12px;color:var(--muted2);text-decoration:line-through;margin-bottom:6px}
+.m-is{font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:300;color:#fff}
+.manifesto-quote{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:300;font-style:italic;color:rgba(245,244,240,.65);line-height:1.7;max-width:600px}
+.palette-row{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;margin-top:2rem}
+.pal{border:0.5px solid var(--gray-line);padding:2rem;text-align:center}
+.pal-letter{font-family:'Cormorant Garamond',serif;font-size:42px;font-weight:300;margin-bottom:.5rem}
+.pal-name{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted2)}
+.pal-color{font-size:10px;color:var(--muted2);margin-top:5px}
+
+/* EXPERIÊNCIA */
+.exp-item{border-top:0.5px solid var(--gray-line);padding:3rem 0;display:grid;grid-template-columns:220px 1fr;gap:2.5rem}
+.exp-co{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:300;color:#fff;margin-bottom:6px}
+.exp-period{font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+.exp-sector{font-size:11px;color:var(--muted2)}
+.exp-role{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:rgba(245,244,240,.55);margin-bottom:1.25rem}
+.exp-desc{font-size:13px;line-height:1.85;color:var(--muted);margin-bottom:1.25rem}
+
+/* COMPETÊNCIAS */
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:3px;margin-top:2rem}
+.sk{border:0.5px solid var(--gray-line);padding:1.5rem}
+.sk-area{font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+.sk-name{font-size:13px;color:rgba(245,244,240,.8);font-weight:300}
+
+/* FORMAÇÃO */
+.edu-item{display:grid;grid-template-columns:180px 1fr;gap:2rem;padding:2.5rem 0;border-top:0.5px solid var(--gray-line)}
+.edu-inst{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:300;color:#fff;margin-bottom:5px}
+.edu-course{font-size:12px;color:var(--muted);margin-bottom:10px}
+.badge{font-size:9px;letter-spacing:.12em;text-transform:uppercase;padding:4px 12px;border:0.5px solid;display:inline-block}
+.badge.active{border-color:var(--gold);color:var(--gold)}
+.badge.done{border-color:var(--muted2);color:var(--muted2)}
+
+/* CONTATO */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:3px;margin-bottom:3rem}
+.cc{border:0.5px solid var(--gray-line);padding:2rem}
+.cc-label{font-size:9px;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin-bottom:10px;display:block}
+.cc-value{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:300;color:#fff;margin-bottom:5px}
+.cc-sub{font-size:11px;color:var(--muted2)}
+.for-grid{display:grid;grid-template-columns:1fr 1fr;gap:3px}
+.for-block{border:0.5px solid var(--gray-line);padding:2rem}
+.for-label{font-size:9px;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem;display:block}
+.for-text{font-size:13px;line-height:1.75;color:var(--muted)}
+
+/* FOOTER */
+footer{border-top:0.5px solid var(--gray-line);padding:2rem 4rem;display:flex;justify-content:space-between;align-items:center}
+.f-brand{font-family:'Cormorant Garamond',serif;font-size:15px;color:var(--gold);letter-spacing:.1em;text-transform:uppercase}
+.f-copy{font-size:10px;color:var(--muted2);letter-spacing:.06em}
+
+/* Bloquear iframes e widgets externos flutuantes */
+iframe:not([src*="youtube"]):not([src*="maps"]),
+.ytp-miniplayer-ui, .ytp-pip-window,
+[class*="mini-player"], [class*="miniplayer"] {
+  display:none!important;
+  pointer-events:none!important;
+}
+
+/* MOBILE */
+@media(max-width:900px){
+  nav{padding:1.25rem 1.5rem}
+  .nav-links{display:none;position:fixed;top:64px;left:0;width:100%;background:rgba(10,10,10,0.98);flex-direction:column;gap:0;padding:1rem 0}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:1rem 2rem;border-bottom:0.5px solid var(--gray-line);font-size:12px}
+  .nav-toggle{display:flex}
+  section{padding:6rem 1.5rem 4rem}
+  #home{grid-template-columns:1fr;gap:3rem;padding-top:8rem}
+  .about-grid,.manifesto-grid,.contact-grid,.for-grid,.palette-row{grid-template-columns:1fr}
+  .exp-item,.edu-item{grid-template-columns:1fr;gap:1rem}
+  .contact-strip{grid-template-columns:1fr}
+  footer{flex-direction:column;gap:.75rem;text-align:center;padding:2rem 1.5rem}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#home" class="logo">HRQ Studio</a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#sobre">Sobre</a></li>
+    <li><a href="#manifesto">Manifesto</a></li>
+    <li><a href="#experiencia">Experiência</a></li>
+    <li><a href="#competencias">Competências</a></li>
+    <li><a href="#formacao">Formação</a></li>
+    <li><a href="#contato">Contato</a></li>
+  </ul>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+  <div>
+    <span class="eyebrow">Performance Marketing &amp; Creative Strategy</span>
+    <h1>Pedro<br>Henrique<br>Prieto</h1>
+    <div class="hero-subtitle">Digital Marketing &amp; Creative Strategist</div>
+    <p class="hero-desc">Especialista em marketing de performance, conteúdo estratégico e produção audiovisual. Fundador da HRQ Studio — onde atmosfera visual encontra resultado real.</p>
+    <div class="btn-row">
+      <a href="#experiencia" class="btn-g">Ver Portfólio</a>
+      <a href="#contato" class="btn-o">Entrar em Contato</a>
+    </div>
+  </div>
+  <div>
+    <div class="studio-card">
+      <span class="eyebrow">Fundador &amp; Diretor Criativo</span>
+      <div class="studio-tagline">"Atmosfera Visual.<br>Estratégia Real."</div>
+      <div class="pills">
+        <span class="pill g">Marketing Digital</span>
+        <span class="pill g">Performance</span>
+        <span class="pill g">Meta Ads</span>
+        <span class="pill">Social Media</span>
+        <span class="pill">Audiovisual</span>
+        <span class="pill">Branding</span>
+        <span class="pill">Fotografia</span>
+        <span class="pill">Copywriting</span>
+        <span class="pill">IA Aplicada</span>
+        <span class="pill">Marketplace</span>
+      </div>
+    </div>
+    <div class="contact-strip">
+      <div class="ci"><label>Localização</label><span>Itu, São Paulo — Brasil</span></div>
+      <div class="ci"><label>Telefone</label><span>+55 11 93284-3172</span></div>
+      <div class="ci"><label>E-mail</label><span>pprieto677@gmail.com</span></div>
+      <div class="ci"><label>Habilitação</label><span>CNH A e B</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section id="sobre">
+  <span class="eyebrow">Quem é</span>
+  <h2>Pedro Henrique Prieto</h2>
+  <div class="about-grid">
+    <div class="about-text">
+      <p>Pedro Henrique Prieto é um profissional de marketing digital com atuação em performance, conteúdo estratégico e direção criativa. Com trajetória construída em agências, projetos freelance e empreendimento próprio, combina <strong>visão analítica e sensibilidade criativa</strong> para entregar resultados mensuráveis e identidades de marca sólidas.</p>
+      <p>Sua abordagem parte da estratégia: antes de criar, entende o contexto do negócio, o comportamento do público e as métricas que importam. Isso se traduz em campanhas de tráfego pago com ROI consistente, conteúdo que posiciona e produção audiovisual que comunica com precisão.</p>
+      <p>É fundador da <strong>HRQ Studio</strong>, projeto autoral que reúne marketing digital, produção de conteúdo e audiovisual sob uma mesma direção criativa. A HRQ opera com a filosofia de que <strong>conteúdo é posicionamento</strong> e dados são decisões — não apenas números.</p>
+      <p>Formado em Tecnologia em Marketing Digital pela Faculdade Anhanguera (2024–2026), com foco em estratégia digital, comportamento do consumidor e gestão de campanhas — sempre aplicando o aprendizado diretamente em projetos reais.</p>
+      <div class="gold-rule"></div>
+      <span class="eyebrow">HRQ Studio</span>
+      <p>A HRQ Studio é um projeto de direção criativa e estratégia de marketing fundado por Pedro Henrique Prieto. Atua na interseção entre performance digital, produção audiovisual e construção de marca — oferecendo às empresas não apenas presença digital, mas <strong>posicionamento real e crescimento mensurável</strong>.</p>
+      <p>O estúdio opera com uma identidade editorial: referências em luxury minimalism, linguagem visual precisa e narrativa construída para gerar desejo, autoridade e conversão.</p>
+    </div>
+    <div class="sidebar">
+      <div class="sb-block">
+        <span class="sb-label">Dados Profissionais</span>
+        <div class="sb-row"><span class="sb-k">Área</span><span class="sb-v">Marketing Digital</span></div>
+        <div class="sb-row"><span class="sb-k">Especialidade</span><span class="sb-v">Performance &amp; Creative</span></div>
+        <div class="sb-row"><span class="sb-k">Localização</span><span class="sb-v">Itu — SP</span></div>
+        <div class="sb-row"><span class="sb-k">Disponibilidade</span><span class="sb-v">Nacional / Internacional</span></div>
+        <div class="sb-row"><span class="sb-k">Modelo</span><span class="sb-v">PJ / Freelance</span></div>
+        <div class="sb-row"><span class="sb-k">Habilitação</span><span class="sb-v">CNH A e B</span></div>
+      </div>
+      <div class="sb-block">
+        <span class="sb-label">Idiomas</span>
+        <div class="sb-row"><span class="sb-k">Português</span><span class="sb-v">Nativo</span></div>
+        <div class="sb-row"><span class="sb-k">Inglês</span><span class="sb-v">Avançado</span></div>
+        <div class="sb-row"><span class="sb-k">Espanhol</span><span class="sb-v">Intermediário</span></div>
+      </div>
+      <div class="sb-block">
+        <span class="sb-label">Redes &amp; Portfólio</span>
+        <div class="sb-row"><span class="sb-k">LinkedIn</span><span class="sb-v"><a href="https://www.linkedin.com/in/pedro-henrique-cardoso-prieto/" target="_blank" style="color:var(--gold);text-decoration:none;">/pedro-henrique-cardoso-prieto</a></span></div>
+        <div class="sb-row"><span class="sb-k">Instagram HRQ</span><span class="sb-v"><a href="https://www.instagram.com/hrqstudio_/" target="_blank" style="color:var(--gold);text-decoration:none;">@hrqstudio_</a></span></div>
+        <div class="sb-row"><span class="sb-k">GitHub</span><span class="sb-v"><a href="https://pedrohprieto.github.io/hrqstudio" target="_blank" style="color:var(--gold);text-decoration:none;">pedrohprieto.github.io/hrqstudio</a></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MANIFESTO -->
+<section id="manifesto">
+  <span class="eyebrow">Filosofia de marca</span>
+  <h2>Manifesto<br>HRQ Studio</h2>
+  <div class="manifesto-grid">
+    <div class="m-item"><div class="m-not">Marketing não é postagem.</div><div class="m-is">Marketing é crescimento.</div></div>
+    <div class="m-item"><div class="m-not">Conteúdo não é publicação.</div><div class="m-is">Conteúdo é posicionamento.</div></div>
+    <div class="m-item"><div class="m-not">Vídeo não é edição.</div><div class="m-is">Vídeo é comunicação.</div></div>
+    <div class="m-item"><div class="m-not">Dados não são números.</div><div class="m-is">Dados são decisões.</div></div>
+  </div>
+  <div class="gold-rule"></div>
+  <p class="manifesto-quote">Acreditamos que toda marca tem uma história que merece ser contada com precisão, beleza e intenção. O nosso trabalho é transformar essa história em resultado — visual, estratégico, mensurável.</p>
+  <div class="palette-row">
+    <div class="pal"><div class="pal-letter" style="color:var(--gold)">A</div><div class="pal-name">Autoridade</div><div class="pal-color">Preto</div></div>
+    <div class="pal"><div class="pal-letter" style="color:#fff">C</div><div class="pal-name">Clareza</div><div class="pal-color">Branco</div></div>
+    <div class="pal"><div class="pal-letter" style="color:var(--gold)">E</div><div class="pal-name">Excelência</div><div class="pal-color">Dourado</div></div>
+  </div>
+</section>
+
+<!-- EXPERIÊNCIA -->
+<section id="experiencia">
+  <span class="eyebrow">Trajetória Profissional</span>
+  <h2>Experiência</h2>
+
+  <div class="exp-item">
+    <div>
+      <div class="exp-co">HRQ Studio</div>
+      <div class="exp-period">2023 — Atual</div>
+      <div class="exp-sector">Agência &amp; Projeto Autoral</div>
+    </div>
+    <div>
+      <div class="exp-role">Fundador · Diretor Criativo · Especialista em Conteúdo</div>
+      <p class="exp-desc">Fundou e dirige a HRQ Studio, projeto autoral que integra marketing digital, produção audiovisual e branding estratégico. Responsável pela concepção de identidades de marca, gestão de campanhas de tráfego pago (Meta Ads), desenvolvimento de estratégias de conteúdo e produção visual para clientes de setores como gastronomia, moda, imóveis e consultoria.</p>
+      <p class="exp-desc">Atua com direção criativa completa: do briefing ao entregável final, passando por copywriting, edição de vídeo, fotografia e análise de performance.</p>
+      <div class="pills">
+        <span class="pill g">Meta Ads</span><span class="pill g">Direção Criativa</span>
+        <span class="pill">Produção Audiovisual</span><span class="pill">Copywriting</span>
+        <span class="pill">Branding</span><span class="pill">Social Media</span>
+        <span class="pill">Edição de Vídeo</span><span class="pill">Fotografia</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="exp-item">
+    <div>
+      <div class="exp-co">Recover Farma</div>
+      <div class="exp-period">2022 — 2023</div>
+      <div class="exp-sector">Saúde &amp; Farma / E-commerce</div>
+    </div>
+    <div>
+      <div class="exp-role">Especialista em Marketplace &amp; Marketing Digital</div>
+      <p class="exp-desc">Responsável pela gestão e crescimento de marketplace em setor farmacêutico. Atuou na otimização de catálogo de produtos, implementação de estratégias de SEO para e-commerce, análise de KPIs e precificação competitiva com base em inteligência de concorrência.</p>
+      <p class="exp-desc">Desenvolveu e monitorou indicadores de performance digital, identificando oportunidades de expansão de catálogo e melhoria de conversão. Operação comercial digital com foco em resultado e eficiência.</p>
+      <div class="pills">
+        <span class="pill g">Marketplace</span><span class="pill g">SEO</span>
+        <span class="pill">KPIs</span><span class="pill">Precificação</span>
+        <span class="pill">E-commerce</span><span class="pill">Performance Digital</span>
+        <span class="pill">Análise de Concorrência</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="exp-item">
+    <div>
+      <div class="exp-co">JP Garcia<br>Imóveis</div>
+      <div class="exp-period">2022 — 2023</div>
+      <div class="exp-sector">Imobiliário</div>
+    </div>
+    <div>
+      <div class="exp-role">Especialista em Marketing Digital &amp; Social Media</div>
+      <p class="exp-desc">Desenvolveu e executou estratégia completa de marketing digital para imobiliária, com foco em geração de leads qualificados e posicionamento de marca no ambiente digital. Planejou calendário editorial, produziu Reels e conteúdo para redes sociais, e construiu identidade visual consistente nas plataformas.</p>
+      <p class="exp-desc">Trabalhou com copywriting orientado à captação, integrando storytelling imobiliário com linguagem de performance para maximizar engajamento e conversão orgânica e paga.</p>
+      <div class="pills">
+        <span class="pill g">Social Media</span><span class="pill g">Captação de Leads</span>
+        <span class="pill">Copywriting</span><span class="pill">Reels</span>
+        <span class="pill">Branding</span><span class="pill">Planejamento de Conteúdo</span>
+        <span class="pill">Posicionamento Digital</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPETÊNCIAS -->
+<section id="competencias">
+  <span class="eyebrow">Skills &amp; Ferramentas</span>
+  <h2>Competências</h2>
+  <div class="skills-grid">
+    <div class="sk"><div class="sk-area">Performance</div><div class="sk-name">Meta Ads</div></div>
+    <div class="sk"><div class="sk-area">Performance</div><div class="sk-name">Growth Marketing</div></div>
+    <div class="sk"><div class="sk-area">Performance</div><div class="sk-name">Analytics &amp; KPIs</div></div>
+    <div class="sk"><div class="sk-area">Performance</div><div class="sk-name">Marketplace</div></div>
+    <div class="sk"><div class="sk-area">Conteúdo</div><div class="sk-name">Copywriting</div></div>
+    <div class="sk"><div class="sk-area">Conteúdo</div><div class="sk-name">Storytelling</div></div>
+    <div class="sk"><div class="sk-area">Conteúdo</div><div class="sk-name">Content Strategy</div></div>
+    <div class="sk"><div class="sk-area">Conteúdo</div><div class="sk-name">Social Media</div></div>
+    <div class="sk"><div class="sk-area">Criativo</div><div class="sk-name">Direção Criativa</div></div>
+    <div class="sk"><div class="sk-area">Criativo</div><div class="sk-name">Branding</div></div>
+    <div class="sk"><div class="sk-area">Criativo</div><div class="sk-name">Edição de Vídeo</div></div>
+    <div class="sk"><div class="sk-area">Criativo</div><div class="sk-name">Fotografia</div></div>
+    <div class="sk"><div class="sk-area">Dados</div><div class="sk-name">SEO</div></div>
+    <div class="sk"><div class="sk-area">Dados</div><div class="sk-name">Pesquisa de Mercado</div></div>
+    <div class="sk"><div class="sk-area">Dados</div><div class="sk-name">Análise de Dados</div></div>
+    <div class="sk"><div class="sk-area">Tecnologia</div><div class="sk-name">IA Aplicada ao Mkt</div></div>
+    <div class="sk"><div class="sk-area">Tecnologia</div><div class="sk-name">Automação</div></div>
+    <div class="sk"><div class="sk-area">Ferramentas</div><div class="sk-name">CapCut</div></div>
+    <div class="sk"><div class="sk-area">Ferramentas</div><div class="sk-name">Canva</div></div>
+    <div class="sk"><div class="sk-area">Ferramentas</div><div class="sk-name">Excel &amp; Planilhas</div></div>
+  </div>
+</section>
+
+<!-- FORMAÇÃO -->
+<section id="formacao">
+  <span class="eyebrow">Educação &amp; Certificações</span>
+  <h2>Formação</h2>
+  <div>
+    <div class="edu-item">
+      <div><span style="font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)">2024 — 2026</span></div>
+      <div>
+        <div class="edu-inst">Faculdade Anhanguera</div>
+        <div class="edu-course">CST em Marketing Digital</div>
+        <span class="badge done">Concluído</span>
+      </div>
+    </div>
+    <div class="edu-item">
+      <div><span style="font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)">2020 — 2022</span></div>
+      <div>
+        <div class="edu-inst">ETEC Martinho Di Ciero</div>
+        <div class="edu-course">Técnico em Desenvolvimento de Sistemas</div>
+        <span class="badge done">Concluído</span>
+      </div>
+    </div>
+  </div>
+  <div class="gold-rule"></div>
+  <span class="eyebrow">Certificações</span>
+  <p style="font-size:13px;color:var(--muted);line-height:1.8;max-width:560px;margin-top:.5rem;margin-bottom:2rem;">Certificações emitidas pela Faculdade Anhanguera · Grupo Kroton — 2025.</p>
+  <div class="skills-grid" style="margin-top:0">
+
+    <div class="sk">
+      <div class="sk-area">Trilha · 120h · 1º sem 2025</div>
+      <div class="sk-name">Argumentação e Análise de Discurso</div>
+    </div>
+
+    <div class="sk">
+      <div class="sk-area">Conteúdo · 60h · 1º sem 2025</div>
+      <div class="sk-name">Análise do Discurso</div>
+    </div>
+
+    <div class="sk">
+      <div class="sk-area">Conteúdo · 60h · 1º sem 2025</div>
+      <div class="sk-name">Teoria da Argumentação Jurídica</div>
+    </div>
+
+    <div class="sk">
+      <div class="sk-area">Trilha · 180h · 2º sem 2025</div>
+      <div class="sk-name">Comunicação em Negócios e Mídias Sociais</div>
+    </div>
+
+    <div class="sk">
+      <div class="sk-area">Trilha · 120h · 2º sem 2025</div>
+      <div class="sk-name">Relações Sociais e Comportamento Humano</div>
+    </div>
+
+    <div class="sk">
+      <div class="sk-area">Trilha · 120h · 2º sem 2025</div>
+      <div class="sk-name">Empreendedorismo e Inovação</div>
+    </div>
+
+    <div class="sk">
+      <div class="sk-area">Conteúdo · 60h · 2º sem 2025</div>
+      <div class="sk-name">Empreendedorismo e Inovação</div>
+    </div>
+
+    <div class="sk">
+      <div class="sk-area">Conteúdo · 60h · 2º sem 2025</div>
+      <div class="sk-name">Processo da Criatividade</div>
+    </div>
+
+    <div class="sk">
+      <div class="sk-area">Conteúdo · 60h · 2º sem 2025</div>
+      <div class="sk-name">Gestão da Comunicação</div>
+    </div>
+
+    <div class="sk">
+      <div class="sk-area">Conteúdo · 60h · 2º sem 2025</div>
+      <div class="sk-name">Gestão e Planejamento de Mídia</div>
+    </div>
+
+    <div class="sk">
+      <div class="sk-area">Conteúdo · 60h · 2º sem 2025</div>
+      <div class="sk-name">Psicologia do Desenvolvimento</div>
+    </div>
+
+    <div class="sk">
+      <div class="sk-area">Conteúdo · 60h · 2º sem 2025</div>
+      <div class="sk-name">Psicologia Aplicada à Saúde</div>
+    </div>
+
+    <div class="sk">
+      <div class="sk-area">Conteúdo · 20h · 2º sem 2025</div>
+      <div class="sk-name">Plano de Marketing</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato">
+  <span class="eyebrow">Vamos trabalhar juntos</span>
+  <h2>Contato</h2>
+  <p style="font-size:14px;color:var(--muted);line-height:1.9;max-width:500px;margin-bottom:3rem">Disponível para projetos, vagas e parcerias — nacionais e internacionais. Respondo dentro de 24 horas.</p>
+  <div class="contact-grid">
+    <div class="cc">
+      <span class="cc-label">Telefone / WhatsApp</span>
+      <div class="cc-value">+55 11 93284-3172</div>
+      <div class="cc-sub">Itu — São Paulo, Brasil</div>
+    </div>
+    <div class="cc">
+      <span class="cc-label">E-mail</span>
+      <div class="cc-value">pprieto677@gmail.com</div>
+      <div class="cc-sub">Resposta em até 24h</div>
+    </div>
+    <div class="cc">
+      <span class="cc-label">LinkedIn</span>
+      <a href="https://www.linkedin.com/in/pedro-henrique-cardoso-prieto/" target="_blank" style="text-decoration:none;">
+        <div class="cc-value" style="font-size:15px;color:var(--gold);">Pedro Henrique Prieto ↗</div>
+      </a>
+      <div class="cc-sub">Perfil profissional</div>
+    </div>
+    <div class="cc">
+      <span class="cc-label">HRQ Studio · Instagram</span>
+      <a href="https://www.instagram.com/hrqstudio_/" target="_blank" style="text-decoration:none;">
+        <div class="cc-value" style="font-size:15px;color:var(--gold);">@hrqstudio_ ↗</div>
+      </a>
+      <div class="cc-sub">Portfólio &amp; Cases</div>
+    </div>
+  </div>
+  <div class="for-grid">
+    <div class="for-block">
+      <span class="for-label">Para Recrutadores</span>
+      <p class="for-text">Disponível para projetos e contratos PJ nas áreas de marketing digital, performance, growth, social media e creative strategy. Mobilidade nacional com CNH A e B.</p>
+    </div>
+    <div class="for-block">
+      <span class="for-label">Para Clientes &amp; Parceiros</span>
+      <p class="for-text">A HRQ Studio atende marcas que buscam posicionamento digital sólido, conteúdo de qualidade editorial e campanhas com resultado real. Projetos sob briefing ou retainer.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="f-brand">HRQ Studio · Pedro Henrique Prieto</div>
+  <div class="f-copy">Itu, São Paulo · Brasil · 2025</div>
+</footer>
+
+<script>
+const toggle = document.getElementById('navToggle');
+const links = document.getElementById('navLinks');
+toggle.addEventListener('click', () => links.classList.toggle('open'));
+links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
+</script>
+</body>
+</html>
